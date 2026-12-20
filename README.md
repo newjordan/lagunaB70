@@ -128,7 +128,7 @@ notes/           ship note for the current kernel set
 docs/            methodology
 ```
 
-Measurement artifacts are MIT. Model: [poolside/Laguna-XS-2.1](https://huggingface.co/poolside/Laguna-XS-2.1)
+Measurement artifacts are [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Model: [poolside/Laguna-XS-2.1](https://huggingface.co/poolside/Laguna-XS-2.1)
 (Apache-2.0) — all credit for the model belongs to poolside. Runtime:
 [llama.cpp](https://github.com/ggml-org/llama.cpp) (ggml-org) with Intel
 oneAPI / XMX. Each keeps its own license.
